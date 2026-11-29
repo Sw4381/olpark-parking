@@ -167,13 +167,15 @@
     const left = OP.CAPACITY - n;
     $('gFree').textContent = left > 220 ? `남은 자리 약 ${(Math.round(left / 10) * 10).toLocaleString()}대` : left > 0 ? '남은 자리가 거의 없습니다' : '수용 대수를 넘었습니다';
     const cross = nc && lv < 3 && nc.cross;
+    const fullAt = actual.map((v, i) => v != null && v >= 90 ? i : -1).filter(i => i >= 0);   // 오늘 이미 만차 수준이던 칸
+    const passed = !cross && lv < 3 && fullAt.length ? `${hm2(360 + fullAt[0] * 30)}~${hm2(390 + fullAt[fullAt.length - 1] * 30)}` : null;
     $('verdict').textContent = cross ? `오늘은 ${OP.hmText(cross.t)}쯤 만차 수준이 예상됩니다`
-      : lv === 3 ? '지금 주차장이 거의 다 찼습니다' : nc ? '오늘은 만차 수준까지 차지 않을 것으로 보입니다' : `지금 주차장은 ${pct}% 찼습니다`;
+      : lv === 3 ? '지금 주차장이 거의 다 찼습니다' : passed ? '오늘 만차 수준은 지나갔습니다' : nc ? '오늘은 만차 수준까지 차지 않을 것으로 보입니다' : `지금 주차장은 ${pct}% 찼습니다`;
     const off = OP.offset();
     const facts = [`<div><dt>지금 주차</dt><dd>${n.toLocaleString()}대<small>수용의 ${pct}%</small></dd></div>`];
     if (nc) {
       facts.push(`<div><dt>앞으로 정점</dt><dd>${nc.peak.t}<small>예상 ${nc.peak.pct}%</small></dd></div>`);
-      facts.push(`<div><dt>만차 예상</dt><dd>${lv === 3 ? '지금' : nc.cross ? nc.cross.t : '없음'}<small>${lv === 3 || nc.cross ? '수용의 90% 이상' : '자리 남음'}</small></dd></div>`);
+      facts.push(`<div><dt>만차 예상</dt><dd>${lv === 3 ? '지금' : nc.cross ? nc.cross.t : passed ? '지남' : '없음'}<small>${lv === 3 || nc.cross ? '수용의 90% 이상' : passed ? passed : '자리 남음'}</small></dd></div>`);
     }
     $('facts').innerHTML = facts.join('');
     // 오늘 하루 요약: 지금, 오늘 가장 붐빈 때, 같은 조건 평균과의 차이

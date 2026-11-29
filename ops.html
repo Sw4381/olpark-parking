@@ -143,12 +143,15 @@
       const zc = nc.z >= 2 ? 'alert' : nc.z >= 1 ? 'warn' : 'ok';
       cells.push({ k: '평소 같은 시각 대비', v: `${signed(nc.r)} <small>평소 ${nc.usual.toLocaleString()}대</small>`, c: zc });
       cells.push({ k: '오늘 남은 시간의 예상 정점', v: `${nc.peak.n.toLocaleString()}대 <small>${OP.hmText(nc.peak.t)}쯤, ${nc.peak.pct}%</small>`, c: nc.peak.n >= OP.FULL ? 'warn' : 'ok' });
+      const fullT = series.filter(r => r.at.slice(0, 10) === now.date && OP.core(r.v) >= OP.FULL).map(r => r.at.slice(11, 16));
+      const passed = !nc.cross && lv < 3 && fullT.length ? `${fullT[0]}~${fullT[fullT.length - 1]}` : null;
       const lead = nc.cross ? OP.hmToMin(nc.cross.t) - OP.hmToMin(cur.at.slice(11, 16)) : null;
-      cells.push({ k: '만차 수준 도달 예상', v: lv === 3 ? '이미 도달' : nc.cross ? `${OP.hmText(nc.cross.t)}쯤 <small>${lead > 0 ? `약 ${Math.round(lead / 30) / 2}시간 뒤` : '곧'}</small>` : '오늘은 없음', c: lv === 3 || (nc.cross && lead <= 60) ? 'alert' : nc.cross ? 'warn' : 'ok' });
+      cells.push({ k: '만차 수준 도달 예상', v: lv === 3 ? '이미 도달' : nc.cross ? `${OP.hmText(nc.cross.t)}쯤 <small>${lead > 0 ? `약 ${Math.round(lead / 30) / 2}시간 뒤` : '곧'}</small>` : passed ? `지남 <small>${passed}</small>` : '오늘은 없음', c: lv === 3 || (nc.cross && lead <= 60) ? 'alert' : nc.cross ? 'warn' : 'ok' });
       if (lv === 3) head = '주차장이 수용 한계에 가깝습니다';
       else if (nc.cross && nc.z >= 1) head = `평소보다 많이 들어오고 있습니다. ${OP.hmText(nc.cross.t)}쯤 만차 수준이 예상됩니다`;
       else if (nc.cross) head = `${OP.hmText(nc.cross.t)}쯤 만차 수준이 예상됩니다`;
       else if (nc.z >= 2) head = `평소 같은 시각보다 ${nc.r.toLocaleString()}대 많습니다`;
+      else if (passed) head = `오늘 만차 수준은 지나갔습니다(${passed})`;
       else head = '평소 수준입니다. 오늘 만차 수준은 예상되지 않습니다';
     } else if (lv === 3) head = '주차장이 수용 한계에 가깝습니다';
     cells.push({ k: '최근 30분 변화', v: signed(ago(30)) });
