@@ -1,10 +1,10 @@
 {
  "source": "한국체육산업개발(주) 올림픽공원 대관정보 (공공데이터포털 15015212)",
  "months": [
-  "202611",
   "202612",
   "202701",
-  "202702"
+  "202702",
+  "202703"
  ],
  "events": [
   {
@@ -61,6 +61,17 @@
    "time_text": "2026년 12월 12일(토) 6시 / 2026년 12월 13() 5시",
    "duration_text": "120분",
    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5170"
+  },
+  {
+   "id": 5188,
+   "title": "최유리 콘서트 2026 : 머무름 ENCORE",
+   "venue_code": "03",
+   "venue": "티켓링크 라이브 아레나",
+   "begin": "2026-12-12",
+   "end": "2026-12-13",
+   "time_text": "토 18시 / 일 17시",
+   "duration_text": "120분",
+   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5188"
   },
   {
    "id": 5174,
@@ -228,5 +239,5 @@
    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5187"
   }
  ],
- "fetched_at_kst": "2026-11-30 02:59:49"
+ "fetched_at_kst": "2026-12-01 14:56:28"
 }
