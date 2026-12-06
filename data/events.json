@@ -19,28 +19,6 @@
    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5136"
   },
   {
-   "id": 5161,
-   "title": "[서울] 2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL]",
-   "venue_code": "02",
-   "venue": "KSPO DOME",
-   "begin": "2026-12-04",
-   "end": "2026-12-06",
-   "time_text": "2026년 12월 4일(금) 오후 7시 2026년 12월 5일(토) 오후 4시 2026년 12월 6일(일) 오후 4시",
-   "duration_text": "약 120분 (인터미션 20분)",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5161"
-  },
-  {
-   "id": 5171,
-   "title": "2026 비 (RAIN) CONCERT [THE SMOKE]",
-   "venue_code": "01",
-   "venue": "올림픽홀",
-   "begin": "2026-12-05",
-   "end": "2026-12-06",
-   "time_text": "2026년 12월 5일(토) 오후 6시 2026년 12월 6일(일) 오후 5시",
-   "duration_text": "총 120분",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5171"
-  },
-  {
    "id": 5172,
    "title": "2026 박지현 팬콘서트 〈멤버쉽 시즌2：2026 박지현 어워즈〉",
    "venue_code": "01",
@@ -239,5 +217,5 @@
    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5187"
   }
  ],
- "fetched_at_kst": "2026-12-01 14:56:28"
+ "fetched_at_kst": "2026-12-07 03:01:36"
 }
