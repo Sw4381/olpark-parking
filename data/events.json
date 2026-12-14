@@ -19,39 +19,6 @@
    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5136"
   },
   {
-   "id": 5172,
-   "title": "2026 박지현 팬콘서트 〈멤버쉽 시즌2：2026 박지현 어워즈〉",
-   "venue_code": "01",
-   "venue": "올림픽홀",
-   "begin": "2026-12-11",
-   "end": "2026-12-13",
-   "time_text": "2026년 12월 11일(금) 오후 7시 2026년 12월 12일(토) 오후 5시 2026년 12월 13일(일) 오후 4시",
-   "duration_text": "총 120분",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5172"
-  },
-  {
-   "id": 5170,
-   "title": "2026 DAVICHI CONCERT 〈IN OUR SCENES〉",
-   "venue_code": "02",
-   "venue": "KSPO DOME",
-   "begin": "2026-12-12",
-   "end": "2026-12-13",
-   "time_text": "2026년 12월 12일(토) 6시 / 2026년 12월 13() 5시",
-   "duration_text": "120분",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5170"
-  },
-  {
-   "id": 5188,
-   "title": "최유리 콘서트 2026 : 머무름 ENCORE",
-   "venue_code": "03",
-   "venue": "티켓링크 라이브 아레나",
-   "begin": "2026-12-12",
-   "end": "2026-12-13",
-   "time_text": "토 18시 / 일 17시",
-   "duration_text": "120분",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5188"
-  },
-  {
    "id": 5174,
    "title": "자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 서울",
    "venue_code": "01",
@@ -217,5 +184,5 @@
    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5187"
   }
  ],
- "fetched_at_kst": "2026-12-07 03:01:36"
+ "fetched_at_kst": "2026-12-14 14:46:38"
 }
