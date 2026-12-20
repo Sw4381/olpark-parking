@@ -19,39 +19,6 @@
    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5136"
   },
   {
-   "id": 5174,
-   "title": "자우림 단독 콘서트 ［ MIDNIGHT EXPRESS 2026-2027 ］ - 서울",
-   "venue_code": "01",
-   "venue": "올림픽홀",
-   "begin": "2026-12-18",
-   "end": "2026-12-20",
-   "time_text": "2026년 12월 18일(금) 오후 8시 2026년 12월 19일(토) 오후 6시 2026년 12월 20일(일) 오후 5",
-   "duration_text": "120분",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5174"
-  },
-  {
-   "id": 5178,
-   "title": "2026 DAY6 Special Concert ‘The Present’",
-   "venue_code": "02",
-   "venue": "KSPO DOME",
-   "begin": "2026-12-18",
-   "end": "2026-12-20",
-   "time_text": "2026.12.18. FRI 7PM / 12.19 SAT 6PM / 12.20 SUN 5PM(KST)",
-   "duration_text": "",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5178"
-  },
-  {
-   "id": 5186,
-   "title": "2026 XIA Musical Concert with Orchestra Vol.9",
-   "venue_code": "03",
-   "venue": "티켓링크 라이브 아레나",
-   "begin": "2026-12-18",
-   "end": "2026-12-20",
-   "time_text": "2026년 12월 18일(금) 7:30PM(KST) 2026년 12월 19일(토) 6PM(KST) 2026년 12월 20일(일) 5PM(KST)",
-   "duration_text": "",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5186"
-  },
-  {
    "id": 5173,
    "title": "2026 박진영 콘서트 〈WET〉",
    "venue_code": "01",
@@ -184,5 +151,5 @@
    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5187"
   }
  ],
- "fetched_at_kst": "2026-12-14 14:46:38"
+ "fetched_at_kst": "2026-12-21 04:25:27"
 }
