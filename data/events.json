@@ -19,17 +19,6 @@
    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5136"
   },
   {
-   "id": 5173,
-   "title": "2026 박진영 콘서트 〈WET〉",
-   "venue_code": "01",
-   "venue": "올림픽홀",
-   "begin": "2026-12-24",
-   "end": "2026-12-26",
-   "time_text": "12.24(목) 8PM 12.25(금) 5PM 12.26(토) 6PM",
-   "duration_text": "",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5173"
-  },
-  {
    "id": 5179,
    "title": "2026 THE BOYZ CONCERT : ZENERATION III",
    "venue_code": "02",
@@ -151,5 +140,5 @@
    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5187"
   }
  ],
- "fetched_at_kst": "2026-12-21 04:25:27"
+ "fetched_at_kst": "2026-12-27 02:46:11"
 }
